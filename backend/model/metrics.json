@@ -1,0 +1,23 @@
+{
+  "selected_model": "Linear SVM",
+  "all_results": {
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.974,
+      "precision": 1.0,
+      "recall": 0.8054,
+      "f1": 0.8922
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9758,
+      "precision": 0.9013,
+      "recall": 0.9195,
+      "f1": 0.9103
+    },
+    "Linear SVM": {
+      "accuracy": 0.9839,
+      "precision": 0.958,
+      "recall": 0.9195,
+      "f1": 0.9384
+    }
+  }
+}
